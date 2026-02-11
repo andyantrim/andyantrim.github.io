@@ -1,0 +1,12 @@
+{{- $repo := .repo -}}
+{{- $data := dict "name" $repo "description" "" "stars" 0 "language" "" "url" (printf "https://github.com/andyantrim/%s" $repo) -}}
+{{- $url := printf "https://api.github.com/repos/andyantrim/%s" $repo -}}
+{{- with try (resources.GetRemote $url) -}}
+  {{- with .Err -}}
+    {{- warnf "GitHub API error for %s: %s" $repo . -}}
+  {{- else -}}
+    {{- $json := .Value | transform.Unmarshal -}}
+    {{- $data = dict "name" $json.name "description" ($json.description | default "") "stars" $json.stargazers_count "language" ($json.language | default "") "url" $json.html_url -}}
+  {{- end -}}
+{{- end -}}
+{{- return $data -}}

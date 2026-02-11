@@ -1,0 +1,30 @@
+- role: "Backend Security Engineering"
+  period: "2025 - Present"
+  achievements:
+    - "Rebuilt key backend components to handle compute-intensive security scanning workloads"
+    - "Engineered multi-cloud support across 4 major cloud providers"
+    - "Reduced cost and compute overhead by rewriting the core scan engine for improved efficiency"
+
+- role: "Platform & SDK Engineering"
+  period: "2023 - 2025"
+  achievements:
+    - "Created public SDK for a data marketplace platform, enabling third-party integrations"
+    - "Built several AI applications on top of the platform, including RAG over structured and unstructured data"
+    - "Refactored core Redis integration layer to improve performance and maintainability"
+    - "Extended and maintained a distributed platform of Go and Python services communicating via libp2p, Redis, and gRPC"
+
+- role: "Real-Time Systems Engineering"
+  period: "2020 - 2023"
+  achievements:
+    - "Owned real-time event system handling 300M+ events/month across in-app notifications and WebSockets"
+    - "Rewrote legacy real-time system to handle scale, implementing horizontal scaling"
+    - "Reduced service memory footprint by ~40% through architecture improvements"
+    - "Debugged and recovered from production outages in Kubernetes environments"
+    - "Implemented CI/CD automated testing pipelines with GitHub Actions"
+
+- role: "Search & Backend Engineering"
+  period: "2017 - 2020"
+  achievements:
+    - "Led implementation of a real-time chat feature, building WebSocket proxy gateway for external users"
+    - "Halved search response times on an Elasticsearch cluster indexing ~1 billion documents"
+    - "Built and shipped features across backend services and AngularJS frontend"

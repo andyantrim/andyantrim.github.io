@@ -1,0 +1,26 @@
+baseURL = "https://andyantrim.github.io/portfolio/"
+languageCode = "en-us"
+title = "Andy Blair | Backend Engineer"
+
+[params]
+  name = "Andy Blair"
+  title = "Backend Engineer"
+  description = "Backend engineer with ~8 years of experience building scalable systems in Go and Python"
+  email = "andyantrim@gmail.com"
+  github = "https://github.com/andyantrim"
+  username = "andy"
+  hostname = "portfolio"
+
+[taxonomies]
+
+[caches]
+  [caches.getresource]
+    dir = ":cacheDir/:project"
+    maxAge = "4h"
+
+[build]
+  [build.buildStats]
+    enable = true
+
+[minify]
+  minifyOutput = true

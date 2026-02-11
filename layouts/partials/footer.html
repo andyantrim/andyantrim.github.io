@@ -1,0 +1,13 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-prompt">
+      <span class="prompt">{{ .Site.Params.username }}@{{ .Site.Params.hostname }}:~$</span>
+      <span class="command">cat contact.txt</span>
+    </div>
+    <div class="footer-links">
+      <a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a>
+      <a href="{{ .Site.Params.github }}" target="_blank" rel="noopener">github.com/andyantrim</a>
+    </div>
+    <p class="footer-copy">&copy; {{ now.Year }} {{ .Site.Params.name }}</p>
+  </div>
+</footer>

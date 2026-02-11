@@ -1,0 +1,21 @@
+- repo: "coreapi"
+  description: ""
+
+- repo: "ragstack-desktop"
+  description: "Desktop RAG application for querying local documents"
+
+- repo: "Crypto"
+  description: ""
+
+- repo: "uk_gov_petition_cli"
+  description: "CLI tool for browsing UK government petitions"
+
+- repo: "ask"
+  description: ""
+
+- repo: "grpc-example"
+  description: "Example gRPC service implementation in Go"
+
+- repo: "WIDY"
+  description: ""
+

@@ -1,0 +1,39 @@
+﻿Andy Blair
+	
+
+(+44) 07482317375
+andyantrim@gmail.com
+	EXPERIENCE
+Software Engineer @ Upwind
+Feb 2025 - Present
+* Rebuilt key backend components in order to handle compute intensive processing work
+* Worked across 4 major cloud providers
+* Cost and compute reduction in rewriting our main scan engine to improve efficiency. 
+Software Engineer @ Iotics
+April 2023 - Jan 2025
+* Created public SDK for data marketplace, as well as implement several AI applications on top of this (RAG over structured and unstructured data)
+* Refactored interaction with key technologies (redis) at the heart of the system, in order to improve performance and maintainability. 
+* Worked on extending and updating core platform, a collection of python and golang applications communicating via libp2p, redis with a GRPC entry way.
+Software Engineer @ Teamwork
+Sept 2020 - April 2023
+* Took on ownership of real time event system (in app notifications plus websockets) that handled, stored, and served >300mn events a month
+   * Rewriting legacy system to handle scale
+   * Implemented horizontal scaling across service
+   * Created new data layer to server data
+   * Reduced memory load of the service around 40% 
+* Involved in helping recover from several outages, or service interruptions, debugging in a K8s environment, and basic devops tasks such as cycling pods, updating config mapping and creating staging deployments of services.
+* Implement automated testing using github Actions in CI/CD pipeline
+Software Engineer @ Anomali
+Sept 2017 - July 2020
+* Normal bug fixes and feature work
+* Lead implementation of a chat feature, building new services (web-socket proxy act as a gateway to internal service for external users)
+* Involved in optimization of most frequently used endpoints, seeing a halving of search time against elasticsearch cluster with ~1bn documents.
+* Worked on several features, optimization and bug fixes on the AngularJS front-end service, including leading the effort to build an in app chat around a mattermost backend.
+EDUCATION
+BSc In Computer Science - QUB
+MONTH 2013 - MONTH 2017
+Graduated 1st class honors. Final year project in processing pipeline for financial transactions in C++
+	SKILLS
+* Golang, python, linux, rabbitmq, redis, elasticsearch, SQL, CI/CD
+* * Links
+Github: github.com/andyantrim

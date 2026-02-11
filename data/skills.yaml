@@ -1,0 +1,40 @@
+- category: "Languages"
+  items:
+    - "Go"
+    - "Python"
+    - "SQL"
+    - "JavaScript"
+    - "C++"
+
+- category: "Infrastructure"
+  items:
+    - "Kubernetes"
+    - "Docker"
+    - "Linux"
+    - "CI/CD"
+    - "GitHub Actions"
+    - "AWS"
+    - "GCP"
+    - "Azure"
+
+- category: "Data & Messaging"
+  items:
+    - "Redis"
+    - "Elasticsearch"
+    - "RabbitMQ"
+    - "PostgreSQL"
+
+- category: "Protocols & APIs"
+  items:
+    - "gRPC"
+    - "REST"
+    - "WebSockets"
+    - "libp2p"
+
+- category: "Domains"
+  items:
+    - "Cloud Security"
+    - "Distributed Systems"
+    - "Real-Time Event Systems"
+    - "Search Infrastructure"
+    - "AI/RAG Applications"
