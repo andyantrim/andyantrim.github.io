@@ -1,0 +1,38 @@
+{{ define "main" }}
+<div class="container">
+  <section class="section blog-list">
+    <h2 class="section-heading">
+      <span class="prompt">{{ .Site.Params.username }}@{{ .Site.Params.hostname }}:~$</span>
+      <span class="command">ls blog/</span>
+    </h2>
+
+    {{ $posts := where .Pages "Kind" "page" }}
+    {{ if $posts }}
+      {{ range $posts.ByDate.Reverse }}
+      <article class="card blog-card">
+        <div class="card-header">
+          <h3 class="card-title">
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+          </h3>
+          <span class="card-date">
+            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+          </span>
+        </div>
+        {{ with .Description }}
+          <p class="blog-summary">{{ . }}</p>
+        {{ end }}
+        {{ with .Params.tags }}
+          <div class="blog-tags">
+            {{ range . }}
+              <span class="tag-pill">{{ . }}</span>
+            {{ end }}
+          </div>
+        {{ end }}
+      </article>
+      {{ end }}
+    {{ else }}
+      <p class="text-muted">No posts yet. Check back soon.</p>
+    {{ end }}
+  </section>
+</div>
+{{ end }}
