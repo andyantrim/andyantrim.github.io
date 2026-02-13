@@ -327,6 +327,134 @@ a:hover {
   font-size: 0.8em;
 }
 
+/* Blog List */
+.blog-summary {
+  color: var(--text-muted);
+  font-size: 0.9em;
+  margin-bottom: 0.75rem;
+}
+
+.blog-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.tag-pill {
+  display: inline-block;
+  font-size: 0.8em;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 0.1rem 0.4rem;
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+/* Blog Post */
+.blog-post-header {
+  margin-bottom: 2rem;
+}
+
+.blog-post-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 0.5rem;
+}
+
+.blog-post-meta {
+  color: var(--text-muted);
+  font-size: 0.85em;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.blog-post-meta-sep {
+  color: var(--border);
+}
+
+.blog-post-content {
+  color: var(--text-muted);
+  font-size: 0.95em;
+  max-width: 700px;
+}
+
+.blog-post-content h2 {
+  font-size: 1.3rem;
+  color: var(--text);
+  margin: 2rem 0 1rem;
+}
+
+.blog-post-content h3 {
+  font-size: 1.1rem;
+  color: var(--text);
+  margin: 1.5rem 0 0.75rem;
+}
+
+.blog-post-content p {
+  margin-bottom: 1rem;
+}
+
+.blog-post-content ul,
+.blog-post-content ol {
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+}
+
+.blog-post-content li {
+  margin-bottom: 0.4rem;
+}
+
+.blog-post-content code {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 0.15rem 0.35rem;
+  font-size: 0.9em;
+}
+
+.blog-post-content pre {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+  overflow-x: auto;
+}
+
+.blog-post-content pre code {
+  border: none;
+  padding: 0;
+  background: none;
+}
+
+.blog-post-content blockquote {
+  border-left: 3px solid var(--green);
+  padding-left: 1rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.blog-post-content a {
+  color: var(--blue);
+}
+
+.blog-post-nav {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.blog-post-nav a {
+  color: var(--blue);
+  font-size: 0.9em;
+}
+
 /* Mobile */
 @media (max-width: 640px) {
   body {
